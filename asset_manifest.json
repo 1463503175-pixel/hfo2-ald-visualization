@@ -1,0 +1,47 @@
+[
+  {
+    "file": "HfO2_ALD_Final_1080p30.mp4",
+    "bytes": 268647723,
+    "sha256": "d4f5908b633e1a2920da644bb47339ac47d21551674dcd0b4eb6c90318117c0f"
+  },
+  {
+    "file": "ALD_Equipment_SW2022_Virtual_Assembly.SLDASM",
+    "bytes": 13501741,
+    "sha256": "4ac29ffbbe40bd86458440fe0ebaff8ec0698603e276bab04f42de677bcdfbf5"
+  },
+  {
+    "file": "01_Hydroxylated_Trench.blend",
+    "bytes": 446479,
+    "sha256": "d53b57f2acb46f71c22e3a91816adbb7e119164f7d074661221e7e23be1cddb3"
+  },
+  {
+    "file": "02_TDMAH_Anchoring_and_First_Purge.blend",
+    "bytes": 883120,
+    "sha256": "72f69b5709b2925ed102a1d411bfeb212ef35e76c725c5b2469587316b002c1d"
+  },
+  {
+    "file": "03_Complete_Single_Site_ALD_Cycle.blend",
+    "bytes": 1298947,
+    "sha256": "f4ada631e9ab82db1f4925230730765f9c5a2ad6e5ca560af11cf46bd805f29e"
+  },
+  {
+    "file": "04_Oxygen_Bridge_and_Conformal_Film.blend",
+    "bytes": 1238516,
+    "sha256": "5d595b746bbc07ac112455a189f9a0ee56a1ae8f27ca2a4cd08239c6a5fa9ab7"
+  },
+  {
+    "file": "05_Native_Continuous_Reaction_and_Film.blend",
+    "bytes": 13972397,
+    "sha256": "8081a1e537802b40409cad469703da6e0717fe333f049a4979a00e56eab0c067"
+  },
+  {
+    "file": "Mandarin_Narration.wav",
+    "bytes": 16620844,
+    "sha256": "2aede50750e25f5b7d17edff700350593cec3cca2e6c872d149f25666d3f1aae"
+  },
+  {
+    "file": "Mandarin_Subtitles.srt",
+    "bytes": 3711,
+    "sha256": "a1d266e468a574705894c5a423ca26f31ef2b547f3ce75abff8cbb9982ba4235"
+  }
+]
