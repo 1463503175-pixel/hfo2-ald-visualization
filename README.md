@@ -5,6 +5,41 @@
 
 A Chinese-language scientific visualization of HfO₂ atomic layer deposition, from an experimentally inspired equipment layout to atom-level surface reactions and conformal film growth.
 
+## 原生 4K 科研渲染 / Native 4K gallery
+
+按全片叙事顺序展示 13 幅无字幕原生 Blender 渲染图（3840×2160）。**点击图片下载超清 PNG 原图**；[全部图集](https://github.com/1463503175-pixel/hfo2-ald-visualization/releases/tag/gallery-v1.0.0)。机理和显示尺度为教学示意，不是实验或仿真计算。
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/1463503175-pixel/hfo2-ald-visualization/releases/download/gallery-v1.0.0/01-deep-trench.png"><img src="assets/4k-gallery/01-deep-trench.jpg" alt="High-aspect-ratio trench" width="100%"></a><br><b>01 · 高深宽比沟道 / High-aspect-ratio trench</b><br>深窄沟道的三面需要均匀覆膜。</td>
+    <td width="50%"><a href="https://github.com/1463503175-pixel/hfo2-ald-visualization/releases/download/gallery-v1.0.0/02-ald-equipment.png"><img src="assets/4k-gallery/02-ald-equipment.jpg" alt="ALD equipment cutaway" width="100%"></a><br><b>02 · 真实结构 ALD 设备 / ALD equipment cutaway</b><br>供源、反应腔与真空抽排三系统。</td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/1463503175-pixel/hfo2-ald-visualization/releases/download/gallery-v1.0.0/03-gas-supply.png"><img src="assets/4k-gallery/03-gas-supply.jpg" alt="Gas sources and pulse valves" width="100%"></a><br><b>03 · 供源柜和脉冲阀 / Gas sources and pulse valves</b><br>实体金属管路连接独立供源。</td>
+    <td width="50%"><a href="https://github.com/1463503175-pixel/hfo2-ald-visualization/releases/download/gallery-v1.0.0/04-vacuum-exhaust.png"><img src="assets/4k-gallery/04-vacuum-exhaust.jpg" alt="Vacuum exhaust and dry pump" width="100%"></a><br><b>04 · KF25 抽排与干泵 / Vacuum exhaust and dry pump</b><br>连续抽排路径及真空泵。</td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/1463503175-pixel/hfo2-ald-visualization/releases/download/gallery-v1.0.0/05-wafer-loading.png"><img src="assets/4k-gallery/05-wafer-loading.jpg" alt="Manual wafer loading" width="100%"></a><br><b>05 · 晶圆人工装载 / Manual wafer loading</b><br>通过腔门将晶圆放入载台。</td>
+    <td width="50%"><a href="https://github.com/1463503175-pixel/hfo2-ald-visualization/releases/download/gallery-v1.0.0/06-hydroxylated-surface.png"><img src="assets/4k-gallery/06-hydroxylated-surface.jpg" alt="Hydroxylated surface" width="100%"></a><br><b>06 · 羟基化表面 / Hydroxylated surface</b><br>表面羟基提供初始反应位点。</td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/1463503175-pixel/hfo2-ald-visualization/releases/download/gallery-v1.0.0/07-tdmah-anchoring.png"><img src="assets/4k-gallery/07-tdmah-anchoring.jpg" alt="TDMAH anchoring" width="100%"></a><br><b>07 · 铪源锚定 / TDMAH anchoring</b><br>配体交换后铪与表面氧成键。</td>
+    <td width="50%"><a href="https://github.com/1463503175-pixel/hfo2-ald-visualization/releases/download/gallery-v1.0.0/08-first-purge.png"><img src="assets/4k-gallery/08-first-purge.jpg" alt="First nitrogen purge" width="100%"></a><br><b>08 · 第一次氮气吹扫 / First nitrogen purge</b><br>带走游离铪源和反应副产物，保留化学吸附物。</td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/1463503175-pixel/hfo2-ald-visualization/releases/download/gallery-v1.0.0/09-water-half-reaction.png"><img src="assets/4k-gallery/09-water-half-reaction.jpg" alt="Water half-reaction" width="100%"></a><br><b>09 · 水半反应 / Water half-reaction</b><br>水参与配体脱除，表面羟基再生。</td>
+    <td width="50%"><a href="https://github.com/1463503175-pixel/hfo2-ald-visualization/releases/download/gallery-v1.0.0/10-second-purge.png"><img src="assets/4k-gallery/10-second-purge.jpg" alt="Second nitrogen purge" width="100%"></a><br><b>10 · 第二次氮气吹扫 / Second nitrogen purge</b><br>移出余量水分子及挥发性产物。</td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/1463503175-pixel/hfo2-ald-visualization/releases/download/gallery-v1.0.0/11-hafnium-oxygen-network.png"><img src="assets/4k-gallery/11-hafnium-oxygen-network.jpg" alt="Hf–O–Hf network" width="100%"></a><br><b>11 · 氧桥连接 / Hf–O–Hf network</b><br>多周期反应扩展局部铪氧网络。</td>
+    <td width="50%"><a href="https://github.com/1463503175-pixel/hfo2-ald-visualization/releases/download/gallery-v1.0.0/12-conformal-film.png"><img src="assets/4k-gallery/12-conformal-film.jpg" alt="Conformal film growth" width="100%"></a><br><b>12 · 共形膜层生长 / Conformal film growth</b><br>左壁、槽底与右壁沿表面法向覆盖并增厚。</td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/1463503175-pixel/hfo2-ald-visualization/releases/download/gallery-v1.0.0/13-wafer-unloading.png"><img src="assets/4k-gallery/13-wafer-unloading.jpg" alt="Completed wafer unloading" width="100%"></a><br><b>13 · 沉积完成取片 / Completed wafer unloading</b><br>沉积完成后解除密封、人工取出晶圆。</td>
+    <td width="50%"></td>
+  </tr>
+</table>
+
 ## 下载 / Downloads
 
 **[下载全部独立文件（Release v1.0.0）](https://github.com/1463503175-pixel/hfo2-ald-visualization/releases/tag/v1.0.0)**
